@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ITAPEVIDENT'S | Odontologia Especializada em Itapevi/SP</title>
+  <meta name="description" content="ITAPEVIDENT'S Odontologia Especializada em Itapevi/SP — Implantes, Ortodontia, Estética Dental e Clínica Geral. Agende sua avaliação pelo WhatsApp." />
+  <meta property="og:title" content="ITAPEVIDENT'S | Odontologia Especializada em Itapevi/SP" />
+  <meta property="og:description" content="Cuidado odontológico completo em Itapevi/SP com plano de tratamento claro. Agende sua avaliação." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#070708" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --black: #070708;
+      --black-soft: #131316;
+      --gold: #D5B05A;
+      --gold-dark: #A6822E;
+      --ivory: #FAF8F3;
+      --ivory-alt: #EFEBE1;
+      --white: #FFFFFF;
+      --ink: #161618;
+      --ink-muted: #585753;
+      --wa: #1B7A43;
+      --wa-hover: #145E33;
+      --border: rgba(7, 7, 8, 0.11);
+      --border-strong: rgba(7, 7, 8, 0.22);
+      --radius: 10px;
+      --shadow-sm: 0 4px 16px rgba(7, 7, 8, 0.06);
+      --shadow-lg: 0 22px 48px rgba(7, 7, 8, 0.28);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --container: 1160px;
+      --transition: 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: clip;
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--ivory);
+      color: var(--ink);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+    p, a, h1, h2, h3, h4, li, small, span, strong, blockquote {
+      overflow-wrap: anywhere;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 16px;
+      min-width: 0;
+    }
+
+    /* Typography */
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 20px;
+      height: 1.5px;
+      background-color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5vw, 3.1rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      color: var(--black);
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--gold-dark);
+      font-weight: 500;
+    }
+
+    /* Buttons (Mobile-First) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 22px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: var(--radius);
+      transition: all var(--transition);
+      white-space: normal;
+      text-align: center;
+      max-width: 100%;
+    }
+
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--black);
+      border: 1px solid var(--gold);
+    }
+
+    .btn-gold:hover { background-color: #E0BD6B; transform: translateY(-1px); }
+
+    .btn-wa {
+      background-color: var(--wa);
+      color: var(--white);
+      border: 1px solid var(--wa);
+    }
+
+    .btn-wa:hover { background-color: var(--wa-hover); transform: translateY(-1px); }
+
+    .btn-black {
+      background-color: var(--black);
+      color: var(--ivory);
+      border: 1px solid var(--black);
+    }
+
+    .btn-black:hover { background-color: var(--black-soft); transform: translateY(-1px); }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--ivory);
+      border: 1px solid rgba(250, 248, 243, 0.32);
+    }
+
+    .btn-outline-light:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(7, 7, 8, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(213, 176, 90, 0.28);
+      color: var(--ivory);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 6px;
+      border: 1px solid rgba(213, 176, 90, 0.4);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(250, 248, 243, 0.78);
+    }
+
+    .nav-links, .nav-actions { display: none; }
+
+    .mobile-toggle {
+      display: inline-flex;
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(250, 248, 243, 0.25);
+      border-radius: var(--radius);
+      color: var(--ivory);
+      flex-shrink: 0;
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background-color: var(--black);
+      color: var(--ivory);
+      padding: 24px 18px;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .mobile-drawer.open { display: flex; }
+
+    .mobile-drawer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-bottom: 16px;
+    }
+
+    .mobile-drawer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin: 28px 0;
+    }
+
+    .mobile-drawer-links a {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 80% 25%, rgba(213, 176, 90, 0.14), transparent 48%),
+                  linear-gradient(135deg, #040405 0%, var(--black) 60%, var(--black-soft) 100%);
+      color: var(--ivory);
+      padding: 36px 0 48px;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-grid > *, .triage-grid > *, .faq-layout > * { min-width: 0; }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background-color: rgba(213, 176, 90, 0.14);
+      border: 1px solid rgba(213, 176, 90, 0.42);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 7vw, 4rem);
+      font-weight: 600;
+      line-height: 1.06;
+      margin-bottom: 16px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    .hero-desc {
+      font-size: 1rem;
+      color: rgba(250, 248, 243, 0.84);
+      max-width: 54ch;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta .btn { width: 100%; }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .metric-item strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      color: var(--gold);
+      line-height: 1.15;
+    }
+
+    .metric-item span {
+      font-size: 0.82rem;
+      color: rgba(250, 248, 243, 0.74);
+    }
+
+    .hero-card {
+      background-color: var(--black);
+      border: 1px solid rgba(213, 176, 90, 0.45);
+      border-radius: 12px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-card img {
+      width: 210px;
+      height: 210px;
+      margin: 0 auto 14px;
+      object-fit: contain;
+    }
+
+    .hero-card p {
+      font-size: 0.9rem;
+      color: rgba(250, 248, 243, 0.8);
+      margin-bottom: 16px;
+    }
+
+    .hero-card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .hero-card-tag {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      background-color: rgba(213, 176, 90, 0.12);
+      color: var(--gold);
+      border: 1px solid rgba(213, 176, 90, 0.35);
+    }
+
+    /* Sections */
+    .section { padding: 52px 0; }
+
+    .section-alt {
+      background-color: var(--ivory-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .section-header p {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      max-width: 52ch;
+    }
+
+    /* Treatments */
+    .treatments-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .treatment-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .treatment-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gold-dark);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .treatment-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--black);
+      margin-bottom: 8px;
+    }
+
+    .treatment-card p { font-size: 0.91rem; color: var(--ink-muted); }
+
+    .treatment-link {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--wa);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Steps */
+    .steps-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+
+    .step-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+    }
+
+    .step-num {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .step-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--black); margin-bottom: 6px; }
+    .step-card p { font-size: 0.9rem; color: var(--ink-muted); }
+
+    /* Payment & Plans */
+    .plans-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 24px; }
+
+    .plan-box {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+    }
+
+    .plan-box h3 { font-family: var(--font-serif); font-size: 1.35rem; color: var(--black); margin-bottom: 8px; }
+    .plan-box p { font-size: 0.9rem; color: var(--ink-muted); }
+
+    /* Testimonials */
+    .testimonials-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+
+    .testimonial-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .testimonial-card blockquote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    .testimonial-meta strong { display: block; font-size: 0.9rem; color: var(--black); }
+    .testimonial-meta span { font-family: var(--font-mono); font-size: 0.7rem; color: var(--gold-dark); }
+
+    /* Triage */
+    .triage-grid { display: grid; grid-template-columns: 1fr; gap: 28px; }
+    .info-cards { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+
+    .info-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+
+    .info-card small {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold-dark);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .info-card p, .info-card a { font-size: 0.94rem; font-weight: 600; color: var(--black); }
+
+    .triage-widget {
+      background-color: var(--white);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 22px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .triage-progress {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .triage-step-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gold-dark);
+      font-weight: 500;
+    }
+
+    .triage-dots { display: flex; gap: 6px; }
+
+    .triage-dot {
+      width: 24px;
+      height: 4px;
+      border-radius: 2px;
+      background-color: var(--ivory-alt);
+    }
+
+    .triage-dot.active { background-color: var(--gold); }
+
+    .triage-panel { display: none; }
+    .triage-panel.active { display: block; }
+
+    .triage-q {
+      font-family: var(--font-serif);
+      font-size: 1.48rem;
+      color: var(--black);
+      margin-bottom: 14px;
+      line-height: 1.18;
+    }
+
+    .option-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 16px; }
+
+    .option-btn {
+      text-align: left;
+      padding: 13px 15px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background-color: var(--ivory);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+      transition: all var(--transition);
+    }
+
+    .option-btn.selected {
+      background-color: var(--black);
+      color: var(--gold);
+      border-color: var(--black);
+    }
+
+    .form-row { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .form-group { margin-bottom: 14px; }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--black);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      color: var(--ink);
+      background-color: var(--ivory);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--gold-dark);
+      background-color: var(--white);
+    }
+
+    .triage-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 14px;
+      gap: 12px;
+    }
+
+    /* FAQ */
+    .faq-layout { display: grid; grid-template-columns: 1fr; gap: 28px; }
+    .faq-list { border-top: 1px solid var(--border-strong); }
+    .faq-item { border-bottom: 1px solid var(--border-strong); }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      padding: 18px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--black);
+    }
+
+    .faq-icon {
+      font-family: var(--font-mono);
+      font-size: 1.2rem;
+      color: var(--gold-dark);
+      transition: transform var(--transition);
+      flex-shrink: 0;
+    }
+
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    .faq-answer {
+      display: none;
+      padding-bottom: 18px;
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+    }
+
+    .faq-item.open .faq-answer { display: block; }
+
+    /* Footer */
+    .footer {
+      background-color: var(--black);
+      color: rgba(250, 248, 243, 0.8);
+      padding: 44px 0 24px;
+      border-top: 2px solid var(--gold);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand { font-family: var(--font-serif); font-size: 1.4rem; color: var(--gold); margin-bottom: 8px; }
+
+    .footer h4 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .footer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; }
+    .footer ul a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: rgba(250, 248, 243, 0.56);
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      z-index: 90;
+      background-color: var(--wa);
+      color: var(--white);
+      padding: 11px 16px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+      transition: transform var(--transition), background-color var(--transition);
+    }
+
+    .wa-float:hover { background-color: var(--wa-hover); transform: translateY(-2px); }
+
+    @media (min-width: 768px) {
+      .container { padding: 0 24px; }
+      .nav-inner { height: 76px; }
+      .brand-name { font-size: 1.32rem; }
+      .hero { padding: 64px 0 80px; }
+      .hero-cta { flex-direction: row; }
+      .hero-cta .btn { width: auto; }
+      .hero-metrics { grid-template-columns: repeat(3, 1fr); }
+      .section { padding: 80px 0; }
+      .section-header { flex-direction: row; justify-content: space-between; align-items: flex-end; }
+      .treatments-grid, .steps-grid, .plans-grid, .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+      .option-grid, .form-row { grid-template-columns: repeat(2, 1fr); }
+      .triage-widget { padding: 32px; }
+      .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+      .footer-bottom { flex-direction: row; justify-content: space-between; }
+      .wa-float { right: 22px; bottom: 22px; padding: 13px 20px; font-size: 0.86rem; }
+    }
+
+    @media (min-width: 1024px) {
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        list-style: none;
+      }
+      .nav-links a {
+        font-size: 0.88rem;
+        font-weight: 500;
+        color: rgba(250, 248, 243, 0.84);
+        transition: color var(--transition);
+      }
+      .nav-links a:hover { color: var(--gold); }
+      .nav-actions { display: flex; align-items: center; }
+      .mobile-toggle { display: none; }
+
+      .hero-grid { grid-template-columns: 1.12fr 0.88fr; gap: 52px; }
+      .treatments-grid, .steps-grid, .testimonials-grid { grid-template-columns: repeat(3, 1fr); }
+      .triage-grid { grid-template-columns: 0.9fr 1.1fr; gap: 48px; }
+      .faq-layout { grid-template-columns: 0.85fr 1.15fr; gap: 48px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="ITAPEVIDENT'S Odontologia Especializada">
+        <img src="logo.png" alt="Logo ITAPEVIDENT'S" />
+        <div class="brand-text">
+          <span class="brand-name">ITAPEVIDENT'S</span>
+          <span class="brand-sub">Odontologia Especializada</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#tratamentos">Tratamentos</a></li>
+          <li><a href="#avaliacao">Avaliação</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#agendar">Agendar</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#agendar" class="btn btn-gold" style="padding:11px 18px; font-size:0.86rem;">
+          Agendar Avaliação
+        </a>
+      </div>
+
+      <button class="mobile-toggle" id="openMenuBtn" aria-label="Abrir menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer-top">
+        <span class="brand-name">ITAPEVIDENT'S</span>
+        <button id="closeMenuBtn" aria-label="Fechar menu" style="color:var(--ivory); font-size:1.6rem;">&times;</button>
+      </div>
+      <ul class="mobile-drawer-links">
+        <li><a href="#tratamentos" class="mobile-nav-link">Tratamentos</a></li>
+        <li><a href="#avaliacao" class="mobile-nav-link">Como funciona a avaliação</a></li>
+        <li><a href="#depoimentos" class="mobile-nav-link">Depoimentos</a></li>
+        <li><a href="#agendar" class="mobile-nav-link">Agendar Avaliação</a></li>
+      </ul>
+    </div>
+    <a href="#agendar" class="btn btn-gold mobile-nav-link" style="width:100%;">
+      Agendar no WhatsApp
+    </a>
+  </div>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">ITAPEVI / SP &bull; ODONTOLOGIA ESPECIALIZADA</div>
+          <h1 class="hero-title">
+            Cuidado odontológico de <em>alto padrão</em> em Itapevi.
+          </h1>
+          <p class="hero-desc">
+            Na <strong>ITAPEVIDENT'S</strong>, cada tratamento começa com uma avaliação transparente, plano etapa por etapa e atendimento acolhedor para devolver saúde, conforto e segurança ao seu sorriso.
+          </p>
+          <div class="hero-cta">
+            <a href="#agendar" class="btn btn-gold">Agendar Avaliação no WhatsApp</a>
+            <a href="#tratamentos" class="btn btn-outline-light">Conhecer Tratamentos</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>Itapevi / SP</strong>
+              <span>Atendimento local e acessível</span>
+            </div>
+            <div class="metric-item">
+              <strong>Plano Claro</strong>
+              <span>Orçamento explicado sem pressa</span>
+            </div>
+            <div class="metric-item">
+              <strong>Agendamento 24h</strong>
+              <span>Confirmação rápida no WhatsApp</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="hero-card">
+            <img src="logo.png" alt="Logo ITAPEVIDENT'S Odontologia Especializada" />
+            <p>Especialidades odontológicas integradas com foco em conforto e naturalidade.</p>
+            <div class="hero-card-tags">
+              <span class="hero-card-tag">Implantes</span>
+              <span class="hero-card-tag">Ortodontia</span>
+              <span class="hero-card-tag">Estética Dental</span>
+              <span class="hero-card-tag">Clínica Geral</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Treatments -->
+    <section class="section" id="tratamentos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Especialidades</span>
+            <h2 class="section-title" style="margin-top:10px;">
+              Tratamentos completos para a <em>saúde do seu sorriso</em>.
+            </h2>
+          </div>
+          <p>
+            Selecione a especialidade desejada para iniciar seu agendamento já direcionado.
+          </p>
+        </div>
+
+        <div class="treatments-grid">
+          <article class="treatment-card">
+            <div>
+              <span class="treatment-num">01 // REABILITAÇÃO</span>
+              <h3>Implantes &amp; Próteses</h3>
+              <p>Reposição fixa e segura de dentes perdidos, devolvendo firmeza na mastigação e estética natural.</p>
+            </div>
+            <a href="#agendar" class="treatment-link quick-select" data-trat="Implantes e Próteses">Avaliar Implantes &rarr;</a>
+          </article>
+
+          <article class="treatment-card">
+            <div>
+              <span class="treatment-num">02 // ALINHAMENTO</span>
+              <h3>Ortodontia</h3>
+              <p>Aparelhos estéticos, autoligados e convencionais para corrigir o alinhamento dentário e a mordida.</p>
+            </div>
+            <a href="#agendar" class="treatment-link quick-select" data-trat="Ortodontia">Avaliar Ortodontia &rarr;</a>
+          </article>
+
+          <article class="treatment-card">
+            <div>
+              <span class="treatment-num">03 // ESTÉTICA</span>
+              <h3>Estética Dental &amp; Clareamento</h3>
+              <p>Clareamento supervisionado, facetas, lentes de contato e restaurações estéticas com aspecto natural.</p>
+            </div>
+            <a href="#agendar" class="treatment-link quick-select" data-trat="Estética Dental e Clareamento">Avaliar Estética &rarr;</a>
+          </article>
+
+          <article class="treatment-card">
+            <div>
+              <span class="treatment-num">04 // PREVENÇÃO</span>
+              <h3>Clínica Geral &amp; Limpeza</h3>
+              <p>Profilaxia, check-up preventivo, tratamento de cáries e acompanhamento periódico para toda a família.</p>
+            </div>
+            <a href="#agendar" class="treatment-link quick-select" data-trat="Clínica Geral e Limpeza">Agendar Check-up &rarr;</a>
+          </article>
+
+          <article class="treatment-card">
+            <div>
+              <span class="treatment-num">05 // ENDODONTIA</span>
+              <h3>Tratamento de Canal</h3>
+              <p>Alívio rápido da dor e preservação do dente natural com técnicas modernas e foco em conforto.</p>
+            </div>
+            <a href="#agendar" class="treatment-link quick-select" data-trat="Tratamento de Canal / Dor">Avaliar Urgência &rarr;</a>
+          </article>
+
+          <article class="treatment-card">
+            <div>
+              <span class="treatment-num">06 // OUTROS</span>
+              <h3>Avaliação Completa</h3>
+              <p>Não tem certeza de qual tratamento precisa? Comece com uma avaliação odontológica completa.</p>
+            </div>
+            <a href="#agendar" class="treatment-link quick-select" data-trat="Avaliação Odontológica Completa">Agendar Avaliação &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Evaluation -->
+    <section class="section section-alt" id="avaliacao">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Como Funciona</span>
+            <h2 class="section-title" style="margin-top:10px;">
+              Atendimento organizado em <em>3 etapas</em>.
+            </h2>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Pré-Agendamento</h3>
+            <p>Você escolhe o tratamento e o período desejado em menos de 1 minuto pelo WhatsApp.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Avaliação Clínica</h3>
+            <p>Exame detalhado para entender suas prioridades e indicar a melhor solução odontológica.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Plano Transparente</h3>
+            <p>Apresentação clara de prazos, etapas e formas de pagamento antes de iniciar qualquer procedimento.</p>
+          </div>
+        </div>
+
+        <div class="plans-grid">
+          <div class="plan-box">
+            <h3>Formas de Pagamento</h3>
+            <p>[PLACEHOLDER: Informar condições de parcelamento no cartão, Pix, boleto ou planos da ITAPEVIDENT'S.]</p>
+          </div>
+          <div class="plan-box">
+            <h3>Convênios &amp; Particular</h3>
+            <p>[PLACEHOLDER: Listar convênios odontológicos aceitos ou informar atendimento particular com recibo para reembolso.]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="depoimentos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Pacientes</span>
+            <h2 class="section-title" style="margin-top:10px;">
+              Confiança construída em <em>Itapevi</em>.
+            </h2>
+          </div>
+          <p>
+            Depoimentos ilustrativos para substituição por relatos reais autorizados pelos pacientes.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <blockquote>“[PLACEHOLDER: trocar por depoimento real de paciente da ITAPEVIDENT'S destacando atenção e conforto.]”</blockquote>
+            <div class="testimonial-meta">
+              <strong>[PLACEHOLDER: Nome do Paciente]</strong>
+              <span>IMPLANTES</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <blockquote>“[PLACEHOLDER: trocar por depoimento real de paciente destacando clareza nas explicações.]”</blockquote>
+            <div class="testimonial-meta">
+              <strong>[PLACEHOLDER: Nome do Paciente]</strong>
+              <span>ORTODONTIA</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <blockquote>“[PLACEHOLDER: trocar por depoimento real de paciente destacando resultado estético.]”</blockquote>
+            <div class="testimonial-meta">
+              <strong>[PLACEHOLDER: Nome do Paciente]</strong>
+              <span>ESTÉTICA DENTAL</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scheduling -->
+    <section class="section section-alt" id="agendar">
+      <div class="container triage-grid">
+        <div>
+          <span class="eyebrow">Agendamento Online</span>
+          <h2 class="section-title" style="margin:10px 0 16px;">
+            Marque sua consulta na <em>ITAPEVIDENT'S</em>.
+          </h2>
+          <p style="color:var(--ink-muted);">
+            Preencha os 2 passos ao lado para enviar sua solicitação diretamente para o WhatsApp da clínica.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <small>WhatsApp / Telefone</small>
+              <a href="tel:+5511900000000">[PLACEHOLDER: (11) 90000-0000]</a>
+            </div>
+            <div class="info-card">
+              <small>Endereço</small>
+              <p>[PLACEHOLDER: Rua, número, bairro — Itapevi/SP, CEP 06600-000]</p>
+            </div>
+            <div class="info-card">
+              <small>Horário de Atendimento</small>
+              <p>[PLACEHOLDER: Segunda a Sexta 09h–18h | Sábado 09h–13h]</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="triage-widget">
+          <div class="triage-progress">
+            <span class="triage-step-label" id="triageStepLabel">ETAPA 1 DE 2 &bull; TRATAMENTO</span>
+            <div class="triage-dots">
+              <span class="triage-dot active" data-dot="1"></span>
+              <span class="triage-dot" data-dot="2"></span>
+            </div>
+          </div>
+
+          <div class="triage-panel active" data-step="1">
+            <h3 class="triage-q">Qual tratamento você procura?</h3>
+            <div class="option-grid" id="tratOptions">
+              <button type="button" class="option-btn selected" data-val="Implantes e Próteses">Implantes e Próteses</button>
+              <button type="button" class="option-btn" data-val="Ortodontia">Ortodontia</button>
+              <button type="button" class="option-btn" data-val="Estética Dental e Clareamento">Estética Dental e Clareamento</button>
+              <button type="button" class="option-btn" data-val="Clínica Geral e Limpeza">Clínica Geral e Limpeza</button>
+              <button type="button" class="option-btn" data-val="Tratamento de Canal / Dor">Tratamento de Canal / Dor</button>
+              <button type="button" class="option-btn" data-val="Avaliação Odontológica Completa">Avaliação Completa</button>
+            </div>
+            <div class="form-group">
+              <label for="periodo">Melhor período:</label>
+              <select id="periodo">
+                <option value="Manhã">Manhã</option>
+                <option value="Tarde">Tarde</option>
+                <option value="Final de tarde / Sábado">Final de tarde / Sábado</option>
+              </select>
+            </div>
+            <div class="triage-nav">
+              <span></span>
+              <button type="button" class="btn btn-black" id="nextTo2">Continuar &rarr;</button>
+            </div>
+          </div>
+
+          <div class="triage-panel" data-step="2">
+            <h3 class="triage-q">Seus dados para confirmar no WhatsApp:</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tNome">Seu nome</label>
+                <input type="text" id="tNome" placeholder="Nome completo" required />
+              </div>
+              <div class="form-group">
+                <label for="tFone">Seu WhatsApp</label>
+                <input type="tel" id="tFone" placeholder="(11) 90000-0000" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="tObs">Observação (opcional)</label>
+              <textarea id="tObs" rows="3" placeholder="Conte brevemente o que gostaria de avaliar..."></textarea>
+            </div>
+            <div class="triage-nav">
+              <button type="button" class="btn" style="color:var(--ink-muted); padding-left:0;" id="backTo1">&larr; Voltar</button>
+              <button type="button" class="btn btn-wa" id="sendTriageBtn">Agendar no WhatsApp &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div>
+          <span class="eyebrow">Dúvidas Frequentes</span>
+          <h2 class="section-title" style="margin:10px 0 14px;">
+            Perguntas comuns antes da <em>consulta</em>.
+          </h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-trigger" aria-expanded="true">
+              <span>Como funciona a primeira avaliação?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Realizamos exame clínico completo, ouvimos suas expectativas e apresentamos o plano de tratamento com etapas e valores transparentes.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Vocês atendem urgências odontológicas?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Sim, priorizamos casos de dor aguda ou fraturas dentárias conforme disponibilidade do dia pelo WhatsApp.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">ITAPEVIDENT'S</div>
+          <p style="font-size:0.9rem; max-width:38ch;">
+            Odontologia Especializada em Itapevi/SP.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#tratamentos">Tratamentos</a></li>
+            <li><a href="#avaliacao">Como funciona</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#agendar">Agendar</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contato &amp; Registro</h4>
+          <ul>
+            <li>[PLACEHOLDER: (11) 90000-0000]</li>
+            <li>[PLACEHOLDER: CRO-SP Resp. Técnico]</li>
+            <li>[PLACEHOLDER: CNPJ 00.000.000/0001-00]</li>
+            <li>[PLACEHOLDER: @itapevidents]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> ITAPEVIDENT'S Odontologia Especializada. Todos os direitos reservados.</span>
+        <span>Itapevi / SP</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="#agendar" class="wa-float" aria-label="Agendar no WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.19-1.24-6.19-3.51-8.41zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.44 9.91-9.92 9.91z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const drawer = document.getElementById('mobileDrawer');
+      const openBtn = document.getElementById('openMenuBtn');
+      const closeBtn = document.getElementById('closeMenuBtn');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function setDrawer(open) {
+        drawer.classList.toggle('open', open);
+        drawer.setAttribute('aria-hidden', String(!open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+      openBtn.addEventListener('click', () => setDrawer(true));
+      closeBtn.addEventListener('click', () => setDrawer(false));
+      mobileLinks.forEach((l) => l.addEventListener('click', () => setDrawer(false)));
+
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach((item) => {
+        const trigger = item.querySelector('.faq-trigger');
+        trigger.addEventListener('click', () => {
+          const isOpen = item.classList.contains('open');
+          faqItems.forEach((el) => {
+            el.classList.remove('open');
+            el.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.classList.add('open');
+            trigger.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      const WHATSAPP_NUMBER = '5511900000000'; // Substituir pelo número real com DDI + DDD
+      let selectedTrat = 'Implantes e Próteses';
+
+      const tratBtns = document.querySelectorAll('#tratOptions .option-btn');
+      tratBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tratBtns.forEach((b) => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          selectedTrat = btn.getAttribute('data-val');
+        });
+      });
+
+      const panels = document.querySelectorAll('.triage-panel');
+      const dots = document.querySelectorAll('.triage-dot');
+      const stepLabel = document.getElementById('triageStepLabel');
+
+      function goToStep(step) {
+        panels.forEach((p) => p.classList.toggle('active', Number(p.getAttribute('data-step')) === step));
+        dots.forEach((d) => d.classList.toggle('active', Number(d.getAttribute('data-dot')) <= step));
+        stepLabel.textContent = step === 1 ? 'ETAPA 1 DE 2 • TRATAMENTO' : 'ETAPA 2 DE 2 • WHATSAPP';
+      }
+
+      document.getElementById('nextTo2').addEventListener('click', () => goToStep(2));
+      document.getElementById('backTo1').addEventListener('click', () => goToStep(1));
+
+      document.querySelectorAll('.quick-select').forEach((link) => {
+        link.addEventListener('click', () => {
+          const t = link.getAttribute('data-trat');
+          selectedTrat = t;
+          tratBtns.forEach((b) => b.classList.toggle('selected', b.getAttribute('data-val') === t));
+          goToStep(2);
+        });
+      });
+
+      document.getElementById('sendTriageBtn').addEventListener('click', () => {
+        const nome = document.getElementById('tNome').value.trim();
+        const fone = document.getElementById('tFone').value.trim();
+        const periodo = document.getElementById('periodo').value;
+        const obs = document.getElementById('tObs').value.trim() || 'Gostaria de agendar uma avaliação.';
+
+        if (!nome || !fone) {
+          alert('Por favor, informe seu nome e WhatsApp.');
+          return;
+        }
+
+        const msg =
+          `Olá ITAPEVIDENT'S, vim pelo site.%0A%0A` +
+          `*Nome:* ${encodeURIComponent(nome)}%0A` +
+          `*WhatsApp:* ${encodeURIComponent(fone)}%0A` +
+          `*Tratamento:* ${encodeURIComponent(selectedTrat)}%0A` +
+          `*Período:* ${encodeURIComponent(periodo)}%0A` +
+          `*Observação:* ${encodeURIComponent(obs)}`;
+
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank', 'noopener');
+      });
+    })();
+  </script>
+</body>
+</html>
